@@ -12,3 +12,5 @@ and add
 options 8192cu rtw_power_mgnt=0
 ```
 then save.
+* Install python-ev3 library: See instructions on github. [https://github.com/topikachu/python-ev3](github).
+* (Optional for dev) Install github
