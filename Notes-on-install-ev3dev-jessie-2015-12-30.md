@@ -12,5 +12,14 @@ and add
 options 8192cu rtw_power_mgnt=0
 ```
 then save.
-* Install python-ev3 library: See instructions on github. [https://github.com/topikachu/python-ev3](github).
+_* Install python-ev3 library: See instructions on github. [https://github.com/topikachu/python-ev3](github)._
+* Actually, a better library is [https://github.com/ddemidov/ev3dev-lang-python](ev3dev-lang-python)
+# Install virtual env
+# Follow ev3dev-lang-python instructions
 * (Optional for dev) Install github
+'''
+clone https://github.com/bwootton/dator
+cd dator
+pip install requests
+pip install pytz
+pip install delorean
